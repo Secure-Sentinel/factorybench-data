@@ -1,0 +1,13 @@
+machine_id,area,ideal_cycle_s
+M01,Press,28
+M02,Cutting,32
+M03,Assembly,36
+M04,Press,40
+M05,Cutting,44
+M06,Assembly,48
+M07,Press,52
+M08,Cutting,56
+M09,Assembly,60
+M10,Press,64
+M11,Cutting,68
+M12,Assembly,72

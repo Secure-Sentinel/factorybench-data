@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A tiny, reproducible factory dataset for hands-on SQL, pandas and Power BI practice.">
+<title>FactoryBench Data | A practice dataset for manufacturing analytics</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="demo.js"></script>
+</head>
+<body>
+<header><div class="shell bar"><a class="brand" href="#top"><span class="mark" aria-hidden="true">FB</span> FactoryBench<span class="muted"> / data</span></a><nav aria-label="Main"><a href="#data">Dataset</a><a href="https://github.com/Secure-Sentinel/factorybench-data">GitHub ↗</a></nav></div></header>
+<main id="top">
+<section class="shell hero">
+<div class="pitch"><p class="eyebrow"><span class="dot"></span> OPEN SOURCE · MIT</p><h1>Your first factory.<br><em>Not a real one.</em></h1><p>Practice manufacturing analytics with fictional machines, shift runs and downtime. No company data, cloud account or Python dependencies required.</p><div class="buttons"><a class="button primary" href="#preview">Explore the demo <span aria-hidden="true">↓</span></a><a class="button secondary" href="https://github.com/Secure-Sentinel/factorybench-data">Get the code ↗</a></div></div>
+<div class="panel" id="preview"><div class="panel-top"><p class="eyebrow">SAMPLE REPORT</p><span class="tag">Seed 42</span></div><h2>30 days on the floor</h2><p class="small muted">January 2026 · 12 fictional machines · 720 shifts · lowest five shown by default</p><div class="filters" aria-label="Filter OEE chart by area"><button aria-pressed="true" data-area="All">All</button><button aria-pressed="false" data-area="Press">Press</button><button aria-pressed="false" data-area="Cutting">Cutting</button><button aria-pressed="false" data-area="Assembly">Assembly</button></div><div id="chart" class="chart" aria-live="polite"><noscript>Enable JavaScript for the OEE chart. The CSV downloads below work without it.</noscript></div><small class="muted">OEE = good units × ideal cycle time ÷ planned time</small></div>
+</section>
+<section class="shell files" id="data"><p class="eyebrow">THREE TABLES · ONE EXERCISE</p><h2>Start with the CSVs</h2><p>Follow the rows from machines to shifts to downtime. Aggregate events to one row per shift before joining production totals.</p>
+<div class="grid"><article><span class="tag">01 / DIMENSION</span><h3>Machines</h3><p>Machine IDs, production areas and ideal cycle times.</p><a download href="data/machines.csv">Download CSV ↓</a></article><article><span class="tag">02 / FACT</span><h3>Shift runs</h3><p>Planned minutes, total units and good units per machine shift.</p><a download href="data/shift_runs.csv">Download CSV ↓</a></article><article><span class="tag">03 / EVENTS</span><h3>Downtime</h3><p>Breakdowns, changeovers and material waits by shift.</p><a download href="data/downtime_events.csv">Download CSV ↓</a></article></div>
+<aside lang="tr"><strong>Türkçe kısa not:</strong> Gerçek fabrika verisi olmadan Power BI, SQL ve pandas pratiği yap. Örnek CSV’leri indir veya GitHub’daki araçla kendi veri setini üret.</aside>
+</section>
+</main><footer class="shell"><span>FactoryBench Data · Synthetic by design</span><a href="https://github.com/Secure-Sentinel/factorybench-data/blob/main/LICENSE">MIT license ↗</a></footer>
+</body></html>
